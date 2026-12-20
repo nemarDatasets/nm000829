@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "fNIRS Dataset for Stroop Decoding",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 55 young adults performing a colour-word Stroop task in a multi-day block-design paradigm, intended for cognitive state decoding. It provides oxygenated and deoxygenated haemoglobin concentration changes from 165 recordings, acquired with a Shimadzu LABNIRS system at about 25.6 Hz. The data are converted to BIDS-NIRS (SNIRF) from the public figshare release, supporting brain-computer interface and neuroscience research.",
+  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system (sampling 25.641 Hz; 12 sources, 12 detectors, 35 source-detector pairs at 30 mm) while participants performed a colour-word Stroop task. HbO and HbR concentration changes from Shimadzu text exports were converted unchanged to SNIRF, with events derived from the Task column.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "authors": {
+    "Lingwei, Zeng": {
+      "orcid": "0000-0002-8331-6179"
+    }
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Stroop task"
+    },
+    {
+      "term": "cognitive state decoding"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.31839673",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000829",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000829",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-026-07800-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.31839673.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "7.11 GB (496 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "source_hash": "9dd5fbaeb6e3f10af66cb155714bfebb1f444361ffd7eea9f1e54de64ccd267f"
+}

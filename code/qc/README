@@ -1,0 +1,20 @@
+# Quality checks of this copy (enrich lane, qc.py)
+
+## Units (units.json)
+
+- Verdict: FLAG (165 of 165 recordings read).
+- hbo: FLAG in 165 recordings; declared units channels.tsv {"mM.cm": 5775}, SNIRF {"none": 5775}; median channel SD 0.019102; magnitudes suggest {"uM": 121, "mM": 44}; declared unit implies median SD 267 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 186 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)
+- hbr: FLAG in 165 recordings; declared units channels.tsv {"mM.cm": 5775}, SNIRF {"none": 5775}; median channel SD 0.014894; magnitudes suggest {"uM": 73, "mM": 92}; declared unit implies median SD 210 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 220 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)
+- Sampling: sidecar SamplingFrequency {"25.641": 165}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 165}.
+- Events: 6156 events in 165 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
+- Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
+
+## Channels (channels.json, recordings.tsv, PNG)
+
+- Channels per recording: {"70": 165}; subjects 55; recordings per subject {"3": 55}.
+- Sources used {"12": 165}, detectors used {"12": 165}, S-D pairs {"35": 165}, wavelengths {"780,805,830": 165}.
+- Channel types: {"hbo": 5775, "hbr": 5775}; short channels (pairs per recording): {"0": 165} ({"3D distance < 15 mm": 165}).
+- Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
+- Signal: {"n_channels_total": 11550, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.156, "sci_median_of_recordings": null, "cardiac_frac_median_of_recordings": 0.184227}.
+- Outliers: 10 recordings, 1 subjects (robust z beyond 3.5 on SCI, cardiac power or signal SD; >20% flat/NaN/saturated channels).
+- cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only).

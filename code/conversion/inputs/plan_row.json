@@ -1,0 +1,18 @@
+{
+ "id": "figshare_31839673",
+ "cid": "figshare:31839673",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "47.9",
+ "participants": "55",
+ "format": "generic:mat; generic:txt",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "5.08",
+ "n_files": "1",
+ "bids_compliant": "no",
+ "local_path": "<WORK_DIR>",
+ "title": "fNIRS Dataset for Stroop Decoding"
+}

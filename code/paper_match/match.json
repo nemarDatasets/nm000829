@@ -1,0 +1,125 @@
+{
+ "nm": "nm000829",
+ "written_utc": "2026-11-08T16:54:42Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000829",
+  "branch": "main",
+  "sha": "e1b979dfe0a795d3eda9cf1bb7551f596254f72f",
+  "commit_date": "2026-11-05T21:23:29+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:27:42Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.6084/m9.figshare.31839673",
+  "title": "fNIRS Dataset for Stroop Decoding",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673",
+  "indexed_text": "text/nm000829__9.txt",
+  "kind": "repository-record",
+  "first_author": "Lingwei, Zeng",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000829.txt",
+  "meta": "text/nm000829.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record 'fNIRS Dataset for Stroop Decoding' (this release)",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.31839673",
+    "quote": "we provide an fNIRS dataset acquired during a Stroop task, consisting of frontal hemoglobin responses from 55 young adults",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31839673; record > description (Abstract), paragraph 4 of text/nm000829__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "55 young adults, three sessions each",
+    "deposit": "55 sub-* folders, 165 recordings",
+    "quote": "Each participant completed three sessions of color-word Stroop task within approximately 2 weeks",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31839673; record > description (Abstract), paragraph 4 of text/nm000829__9.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "colour-word Stroop",
+    "deposit": "TaskName stroop",
+    "quote": "Each participant completed three sessions of color-word Stroop task within approximately 2 weeks",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31839673; record > description (Abstract), paragraph 4 of text/nm000829__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Lingwei, Zeng",
+    "deposit": "Authors: Lingwei, Zeng"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 55,
+    "file": "sub-* folders (55); participants.tsv rows 55"
+   },
+   "paper": {
+    "value": 55,
+    "quote": "consisting of frontal hemoglobin responses from 55 young adults",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31839673; record > description (Abstract), paragraph 4 of text/nm000829__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "consisting of frontal hemoglobin responses from 55 young adults",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31839673; record > description (Abstract), paragraph 4 of text/nm000829__9.txt]"
+   },
+   "verdict": "fill",
+   "note": "young adults"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "frontal cortex"
+    ],
+    "quote": "consisting of frontal hemoglobin responses from 55 young adults",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31839673; record > description (Abstract), paragraph 4 of text/nm000829__9.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS during the Stroop task for decoding (Lingwei 2026)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "enrichment pipeline (paper/report match)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

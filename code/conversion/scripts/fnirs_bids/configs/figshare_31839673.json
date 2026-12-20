@@ -1,0 +1,20 @@
+{
+ "reader": "shimadzu_txt",
+ "include_regex": "(?i)/raw/.*\\.txt$",
+ "table_note": "Shimadzu text exports; only files whose header ends in a Time(sec)/oxyHb table are signals.",
+ "allow_failures": false,
+ "task": "stroop",
+ "run_regex": "/test(\\d+)/raw/",
+ "events_note": "The Mark column of these Shimadzu exports is empty; events are converted from the Task column: one event per block of a non-zero Task code (onset = first sample of the block, duration = block length), trial_type = the code (11, 12, 13, 101, 102). The meaning of each code is not stated in the converted files.",
+ "not_converted_note": "Preprocessed exports (NirsData/test*/prep), MATLAB copies, behavioural data (ExpBehavData) and analysis code (Code/) are not converted; they remain available from the source.",
+ "wavelengths": [
+  780,
+  805,
+  830
+ ],
+ "wavelengths_evidence": "paper: \"an optical brain function imaging device (LABNIRS, Shimadzu Corp., Japan) was used to monitor the concentration of hemoglobin in the frontal cortex via a three-wavelength near-infrared semiconductor laser (780 nm, 805 nm, and 830 nm).\" (Sci Data data descriptor \"An fNIRS Dataset for Cognitive Decoding during a Multi-day Block-design ...\" (Europe PMC fullTextXML PMC13443585, PMID 42557261), section Methods > Instruments)",
+ "exclude_hbt": true,
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}

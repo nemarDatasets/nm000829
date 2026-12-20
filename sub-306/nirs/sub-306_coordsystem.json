@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions from SD.SrcPos / SD.DetPos of the Homer probe file of the source release: 2D probe-plane layout coordinates (every z is 0); they describe the arrangement of the optodes on the probe holder, not positions on the head. SD.SpatialUnit in the file says 'mm'. Written here in millimetres. No head coordinate frame is stated, so the system is Other."
+}

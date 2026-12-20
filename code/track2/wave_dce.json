@@ -1,0 +1,80 @@
+{
+ "base": "94498e89789a5a66ccde16f149eae7954852863d",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "94498e89789a5a66ccde16f149eae7954852863d",
+   "json_sha256": "14593af7a3f1ffc84c5a8a15cec2124c4c5916c7e73a54b3bc07a73498b0654b",
+   "path": "<WORK_DIR>",
+   "ready_sha256": "bea91ad292bcc0071c6c13953ef8c1b0033212708b35fc6dc72dc170e29ee184"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 6,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "11",
+     "quote": "Stimulus type: 11-Neutral; 12-Congruent; 13-Incongruent",
+     "source": "https://www.nature.com/articles/s41597-026-07800-4"
+    },
+    {
+     "code": "12",
+     "quote": "Stimulus type: 11-Neutral; 12-Congruent; 13-Incongruent",
+     "source": "https://www.nature.com/articles/s41597-026-07800-4"
+    },
+    {
+     "code": "13",
+     "quote": "Stimulus type: 11-Neutral; 12-Congruent; 13-Incongruent",
+     "source": "https://www.nature.com/articles/s41597-026-07800-4"
+    },
+    {
+     "code": "101",
+     "quote": "Onset marker: 101 for resting state (3 minutes) or formal test",
+     "source": "https://www.nature.com/articles/s41597-026-07800-4"
+    },
+    {
+     "code": "102",
+     "quote": "End marker: 102",
+     "source": "https://www.nature.com/articles/s41597-026-07800-4"
+    },
+    {
+     "code": "*",
+     "finding": "round 1: 5 code(s) with a stated meaning, unmapped 1.",
+     "quote": "",
+     "source": "C/levels/nm000829.json (wave C round 1, READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status partial; mapped 5; papers: 10.1038/s41597-026-07800-4 (oa_html); 10.6084/m9.figshare.31839673 (deposit_txt)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000829.json (paper round, miner C)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-stroop_events.json"
+   ],
+   "n_levels": 6,
+   "payload_base": "94498e89789a5a66ccde16f149eae7954852863d",
+   "per_file": [
+    {
+     "codes_added": 6,
+     "file": "task-stroop_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "4"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
