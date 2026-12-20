@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 55 young adults performing a colour-word Stroop task in a multi-day block-design paradigm, intended for cognitive state decoding. It provides oxygenated and deoxygenated haemoglobin concentration changes from 165 recordings, acquired with a Shimadzu LABNIRS system at about 25.6 Hz. The data are converted to BIDS-NIRS (SNIRF) from the public figshare release, supporting brain-computer interface and neuroscience research.",
-  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system (sampling 25.641 Hz; 12 sources, 12 detectors, 35 source-detector pairs at 30 mm) while participants performed a colour-word Stroop task. HbO and HbR concentration changes from Shimadzu text exports were converted unchanged to SNIRF, with events derived from the Task column.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 55 young adults performing a colour-word Stroop task in a multi-day block design, intended for cognitive state decoding. It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF) with 165 recordings. The data support brain-computer interface, psychiatric diagnosis and rehabilitation research, and neuroscientific study.",
+  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system at about 25.6 Hz, using 12 sources and 12 detectors that form 35 source-detector pairs at 30 mm separation. Participants performed a colour-word Stroop task. HbO and HbR concentration changes from the Shimadzu text exports were converted unchanged to SNIRF, with events derived from the Task column codes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,7 +19,7 @@
       "term": "Stroop task"
     },
     {
-      "term": "cognitive state decoding"
+      "term": "cognitive decoding"
     },
     {
       "term": "brain-computer interface"
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9dd5fbaeb6e3f10af66cb155714bfebb1f444361ffd7eea9f1e54de64ccd267f"
+  "source_hash": "b4d8c834076cbf7f9ddf35f65f3684fb354da41b95fabb0d13f53ff601cfc94d"
 }
