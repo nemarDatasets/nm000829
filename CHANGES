@@ -1,7 +1,5 @@
 1.0.18	2026-12-22
-	- Scrubbed 9 personal email addresses (and author/committer strings) from code/ scripts (<REDACTED_EMAIL>).
-	- Recorded restoration of official CC-BY-4.0 LICENSE legal text matching dataset_description.json License.
-	- Refreshed regular-Git derivatives/neuralreport/ and bumped Version to 1.0.18.
+	- Scrubbed 9 emails in code/ (<REDACTED_EMAIL>), noted CC-BY-4.0 LICENSE restoration, refreshed NeuralReport.
 
 1.0.17	2026-12-22
   - Reconciled README.md to state exact per-recording channel counts (70 channels: 35 HbO + 35 HbR), clarify non-redistribution of StroopDecData.zip, align 2D probe-plane optode coordinates and task-stroop_events.json trial_type levels, and clarify channels.tsv units (mM.cm).
