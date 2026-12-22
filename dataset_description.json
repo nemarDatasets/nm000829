@@ -31,7 +31,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Lingwei, Zeng. \"fNIRS Dataset for Stroop Decoding\". https://figshare.com/articles/dataset/fNIRS_Dataset_for_Stroop_Decoding/31839673, and this NEMAR deposit.",
-  "Version": "1.0.17",
+  "Version": "1.0.18",
   "EthicsApprovals": [
     "Medical Ethics Committee of the First Affiliated Hospital of the Fourth Military Medical University (Approval No. KY20243578-1)"
   ]
