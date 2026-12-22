@@ -9,7 +9,7 @@
 - Events: 6156 events in 165 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"70": 165}; subjects 55; recordings per subject {"3": 55}.
 - Sources used {"12": 165}, detectors used {"12": 165}, S-D pairs {"35": 165}, wavelengths {"780,805,830": 165}.

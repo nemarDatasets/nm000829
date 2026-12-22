@@ -1,12 +1,12 @@
-"""fNIRS dataset -> paper linking: resolve, score, pick, fill from OA full text (Voyager Job; stdlib + common.http).
+"""fNIRS dataset -> paper linking: resolve, score, pick, fill from OA full text (batch job; stdlib + common.http).
 
-    python3 papers_link.py link     -> R5/papers/{papers.resolved.jsonl, links.scored.jsonl}
-    python3 papers_link.py fill     -> R5/papers/{fulltext/<pmcid|key>.json, fill.jsonl}
-    python3 papers_link.py write    -> R5/census/{paper_links.csv, fnirs_datasets_papers.csv, PAPERS.md} + gap counts
+    python3 papers_link.py link     -> <WORKSPACE_PATH> links.scored.jsonl}
+    python3 papers_link.py fill     -> <WORKSPACE_PATH> fill.jsonl}
+    python3 papers_link.py write    -> <WORKSPACE_PATH> fnirs_datasets_papers.csv, PAPERS.md} + gap counts
 
-Inputs: R5/papers/r1_repo.jsonl, r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), R5/literature/leads.tsv,
-R5/extra/literature/leads.*.tsv (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
-R5/verify/candidates.jsonl 'papers' (PMC ids from the literature harvest).
+Inputs: <WORKSPACE_PATH> r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), <WORKSPACE_PATH>
+<WORKSPACE_PATH> (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
+<WORKSPACE_PATH> 'papers' (PMC ids from the literature harvest).
 Paper metadata: OpenAlex singleton GET /works/doi:<doi> (free; no search calls), fallback Crossref /works/<doi>,
 Europe PMC for PMID/PMCID. Full text: Europe PMC fullTextXML (PMC OA subset), else the OpenAlex best OA location
 (landing HTML or PDF through pypdf when available).
@@ -24,7 +24,7 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, '/work/py')
+sys.path.insert(0, '<WORK_DIR>')
 sys.path.insert(0, os.path.join(os.environ.get('R5', '<WORK_DIR>'), 'papers', 'pylib'))  # vendored pypdf (pure python)
 from common import CACHE, STATS, WORK, http, jget, log  # noqa: E402
 from papers_lib import (CENSUS, P, R5, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402
