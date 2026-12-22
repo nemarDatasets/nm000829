@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 55 participants performing a block-design Stroop task over three runs each. It provides oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector channels sampled at 25.6 Hz. The data are intended for cognitive decoding research. This is a BIDS-NIRS derivative conversion of the public Figshare release.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channels at 30 mm separation, sampled at 25.641 Hz. Each participant completed three continuous Stroop task runs with neutral, congruent and incongruent blocks. The released HbO and HbR concentration changes were converted unchanged from Shimadzu text exports to SNIRF.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 55 participants performing a multi-day block-design Stroop task, with three runs per participant. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector channels sampled at about 25.6 Hz, together with block-level events for neutral, congruent and incongruent conditions. This is a BIDS-NIRS derivative copy of the public Figshare release, intended for cognitive decoding research.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 source-detector pairs at 30 mm separation, sampled at 25.64 Hz. HbO and HbR concentration changes were exported as text files and converted unchanged to SNIRF. Block-level events were extracted from the Task column of the exports.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,12 +25,12 @@
       "term": "hemoglobin"
     },
     {
+      "term": "block design"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "block design"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4426295c87cf86ea692bcb435eb059de758dcbb539227fd4e7653eda7ffc33af"
+  "source_hash": "11dcf94f0233297e5a91869d9b60f5b62557b01bdad6e7b732372443b24451a8"
 }
