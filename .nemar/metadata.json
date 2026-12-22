@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 55 young adults performing a colour-word Stroop task in a multi-day block design, intended for cognitive state decoding. It provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF) with 165 recordings. The data support brain-computer interface, psychiatric diagnosis and rehabilitation research, and neuroscientific study.",
-  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system at about 25.6 Hz, using 12 sources and 12 detectors that form 35 source-detector pairs at 30 mm separation. Participants performed a colour-word Stroop task. HbO and HbR concentration changes from the Shimadzu text exports were converted unchanged to SNIRF, with events derived from the Task column codes.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 55 participants performing a block-design Stroop task over three runs each. It provides oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector channels sampled at 25.6 Hz. The data are intended for cognitive decoding research. This is a BIDS-NIRS derivative conversion of the public Figshare release.",
+  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channels at 30 mm separation, sampled at 25.641 Hz. Each participant completed three continuous Stroop task runs with neutral, congruent and incongruent blocks. The released HbO and HbR concentration changes were converted unchanged from Shimadzu text exports to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,15 +22,15 @@
       "term": "cognitive decoding"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "block design"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b4d8c834076cbf7f9ddf35f65f3684fb354da41b95fabb0d13f53ff601cfc94d"
+  "source_hash": "4426295c87cf86ea692bcb435eb059de758dcbb539227fd4e7653eda7ffc33af"
 }
