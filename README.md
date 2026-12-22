@@ -8,7 +8,7 @@ BIDS-NIRS derivative copy of the public Figshare release by Lingwei Zeng ("fNIRS
 
 - **Subjects**: 55 (`sub-304` through `sub-425`, matching the numeric participant IDs in the release).
 - **Sessions**: 0 BIDS session directories (`3` runs per participant, 165 SNIRF recordings total).
-- **Duration and sampling rate**: `47.905` hours total across `165` continuous `task-stroop` SNIRF recordings, sampled at `25.641 Hz`.
+- **Duration and sampling rate**: `47.905` hours total across `165` continuous `task-stroop` SNIRF recordings, sampled at `25.641 Hz` (`25.64 Hz`).
 - **Channels per recording**: Every recording contains **`70`** channels (**`35`** `NIRSCWHBO` + **`35`** `NIRSCWHBR` channels, `11,550` channels across all `165` runs).
 - **Units**: `_channels.tsv` declares `mM.cm` (matching Shimadzu LABNIRS/FOIRE output documentation for Hb concentration change times optical path length). Note that `code/qc/units.json` flagged an automated magnitude check because the original source exports did not include an explicit unit header.
 
