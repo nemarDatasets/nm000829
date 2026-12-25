@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 55 participants performing a block-design Stroop task over three runs each. It provides continuous oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes from 35 source-detector channels sampled at about 25.6 Hz, with block-level events for neutral, congruent and incongruent stimuli. This is a BIDS-NIRS derivative conversion of the public Figshare release, intended for cognitive decoding research.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS/FOIRE system using 12 sources and 12 detectors forming 35 channels at 30 mm separation, at 25.64 Hz. Each participant completed three continuous Stroop task runs. HbO and HbR concentration changes were converted unchanged from the Shimadzu text exports to SNIRF, with 2D probe layout coordinates in millimetres.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 55 participants performing a block-design Stroop task over three runs each. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector channels sampled at about 25.6 Hz, with neutral, congruent and incongruent conditions. This is a BIDS-NIRS derivative copy of the public Figshare release, intended for cognitive decoding research.",
+  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channel pairs at 30 mm separation. Participants completed three Stroop runs each, with 165 SNIRF recordings in total. HbO and HbR concentration changes were converted unchanged from the Shimadzu text exports into SNIRF, with block-level events taken from the Task column.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "executive function"
+      "term": "block design"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "249fd0173072a1b456bb5f8e7173666f5c3b69136db7db5fa5c6d8ae0fe27843"
+  "source_hash": "8ca2ba9d5188e2cf158bb4d9bc0f5bb340d98975b6497eca18cc11a502432d12"
 }
