@@ -1,6 +1,0 @@
-Repository record: fNIRS Dataset for Stroop Decoding
-DOI: https://doi.org/10.6084/m9.figshare.31839673
-Journal / year: n/a 2026
-File: 10.6084_m9.figshare.31839673.txt: plain text of the copy at https://api.datacite.org/dois/10.6084%2Fm9.figshare.31839673 (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/metadata.json (licence_of_this_copy); text record text/nm000829.txt; retrieved 2026-11-08T15:28:50Z.
-Please cite the repository record; the licence terms above apply to these files.

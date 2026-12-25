@@ -1,5 +1,7 @@
 # fNIRS Dataset for Stroop Decoding
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 BIDS-NIRS derivative copy of the public Figshare release by Lingwei Zeng ("fNIRS Dataset for Stroop Decoding",
 `doi:10.6084/m9.figshare.31839673.v2`, CC-BY-4.0; companion paper `doi:10.1038/s41597-026-07800-4`). Version 2
 (2026-05-29) is the release converted here.
