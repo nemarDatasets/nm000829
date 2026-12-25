@@ -1,15 +1,16 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 55 participants performing a block-design Stroop task over three runs each. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector channels sampled at about 25.6 Hz, with neutral, congruent and incongruent conditions. This is a BIDS-NIRS derivative copy of the public Figshare release, intended for cognitive decoding research.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channel pairs at 30 mm separation. Participants completed three Stroop runs each, with 165 SNIRF recordings in total. HbO and HbR concentration changes were converted unchanged from the Shimadzu text exports into SNIRF, with block-level events taken from the Task column.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 55 participants performing a block-design Stroop task, with three runs per participant (165 recordings). It provides oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector channels sampled at about 25.6 Hz, together with block-level events for neutral, congruent and incongruent conditions. This is a BIDS-NIRS derivative copy of the public Figshare release, intended for cognitive decoding research.",
+  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channels at 30 mm separation, sampled at 25.641 Hz. Each participant completed three runs of a Stroop task with neutral, congruent and incongruent blocks. HbO and HbR concentration-change values from the Shimadzu text exports were converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
     "Lingwei, Zeng": {
       "orcid": "0000-0002-8331-6179"
-    }
+    },
+    "Zeng, Lingwei": {}
   },
   "keywords": [
     {
@@ -25,12 +26,21 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "block design"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Stroop Test",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013334"
+    },
+    {
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -79,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ca2ba9d5188e2cf158bb4d9bc0f5bb340d98975b6497eca18cc11a502432d12"
+  "source_hash": "f7cfeeea5ccf8298320dcc2981bbee5f777d524c4dc72f69fa7cfddab85b6f11"
 }
