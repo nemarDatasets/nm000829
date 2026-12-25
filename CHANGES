@@ -1,3 +1,7 @@
+1.0.19	2026-12-25
+	- README: added a Source section and removed statements about the sourcedata/ directory, which is no longer part of this copy.
+	- Author name written family name first (Zeng, Lingwei). No recording or event file changed.
+
 1.0.18	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Scrubbed 9 emails in code/ (<REDACTED_EMAIL>), noted CC-BY-4.0 LICENSE restoration, refreshed NeuralReport.

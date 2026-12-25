@@ -1,10 +1,14 @@
 # fNIRS Dataset for Stroop Decoding
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 BIDS-NIRS derivative copy of the public Figshare release by Lingwei Zeng ("fNIRS Dataset for Stroop Decoding",
 `doi:10.6084/m9.figshare.31839673.v2`, CC-BY-4.0; companion paper `doi:10.1038/s41597-026-07800-4`). Version 2
 (2026-05-29) is the release converted here.
+
+## Source
+
+- Dataset record: Zeng, Lingwei. "fNIRS Dataset for Stroop Decoding", Figshare, version 2.
+- DOI: https://doi.org/10.6084/m9.figshare.31839673.v2
+- URL: https://figshare.com/articles/dataset/fNIRS_Dataset_for_Stroop_Decoding/31839673
 
 ## Overview
 
@@ -21,8 +25,8 @@ BIDS-NIRS derivative copy of the public Figshare release by Lingwei Zeng ("fNIRS
 ## Included and excluded files
 
 - **Included BIDS recordings**: All `165` converted SNIRF recordings (with matching `_nirs.json`, `_channels.tsv`, `_events.tsv`, `_optodes.tsv`, and `_coordsystem.json` files) are included in `sub-304/`..`sub-425/`.
-- **Excluded original archive**: The original Figshare v2 archive (`StroopDecData.zip`, `5,076,812,783` bytes, containing raw text exports, `.mat`, `.csv`, `.m`, `.sd`, behavioural data, and analysis scripts) is **not** included in `sourcedata/`. It was omitted during conversion because the archive contained embedded email addresses and acquisition dates; it remains available at the upstream Figshare record.
-- **`sourcedata/` contents**: `sourcedata/figshare_31839673/` contains only `MANIFEST.tsv` and `EXCLUDED.tsv`, `sourcedata/README` and `sourcedata/LICENCE-source.txt` document provenance and licence terms, and `sourcedata/paper/` contains the extracted Figshare metadata text (`10.6084_m9.figshare.31839673.txt`) and `LICENSE.txt`.
+- **Excluded original files**: this copy has no `sourcedata/` directory. The original Figshare v2 archive (`StroopDecData.zip`, containing raw text exports, `.mat`, `.csv`, `.m`, `.sd`, behavioural data and analysis scripts) is available at the Figshare record above.
+- **Conversion code**: `code/conversion/` expects the original files; download them from the Figshare record to rerun it.
 
 ## Optode positions
 
@@ -54,7 +58,6 @@ Across all `165` runs, `*_events.tsv` contains `6,156` block-level events extrac
 ├── derivatives/neuralreport/{README.md,dataset_description.json,report.html,summary.json}
 ├── participants.json
 ├── participants.tsv
-├── sourcedata/{LICENCE-source.txt,README,figshare_31839673/{EXCLUDED.tsv,MANIFEST.tsv},paper/}
 ├── task-stroop_events.json
 └── sub-304/ .. sub-425/ (55 subjects)
     └── nirs/
