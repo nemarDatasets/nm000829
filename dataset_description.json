@@ -34,5 +34,6 @@
   "Version": "1.0.19",
   "EthicsApprovals": [
     "Medical Ethics Committee of the First Affiliated Hospital of the Fourth Military Medical University (Approval No. KY20243578-1)"
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000829"
 }
