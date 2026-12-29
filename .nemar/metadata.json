@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded during a multi-day block-design Stroop task, intended for cognitive decoding. It contains oxygenated and deoxygenated haemoglobin concentration changes from 55 participants, with 3 runs each (165 recordings) at 25.64 Hz across 35 source-detector channels. This is a BIDS-NIRS derivative conversion of the public Figshare release, with block-level events for neutral, congruent and incongruent stimuli.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channels at 30 mm separation, sampled at 25.64 Hz. Each participant completed three runs of a block-design Stroop task with neutral, congruent and incongruent conditions. Shimadzu text exports of HbO and HbR concentration changes were converted unchanged to SNIRF/BIDS-NIRS.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 55 participants performing a block-design Stroop task over three runs, with neutral, congruent, and incongruent conditions. It is a BIDS-NIRS derivative copy of a public Figshare release and contains oxygenated and deoxygenated haemoglobin concentration changes at 25.64 Hz across 35 source-detector channels. The dataset is intended for cognitive decoding research.",
+  "methods_description": "Recordings were made with a Shimadzu LABNIRS system using 12 sources and 12 detectors, forming 35 channel pairs at 30 mm separation, sampled at 25.641 Hz. Each participant completed three runs of a block-design Stroop task. HbO and HbR concentration changes were converted unchanged from Shimadzu text exports into SNIRF files with BIDS-NIRS metadata.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,12 +25,13 @@
       "term": "hemoglobin"
     },
     {
-      "term": "block design"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -79,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f7cfeeea5ccf8298320dcc2981bbee5f777d524c4dc72f69fa7cfddab85b6f11"
+  "source_hash": "18b0e06b378aca312ff3ce14c00f73d2f7c37fd72f301723a6df8039bb51de88"
 }
