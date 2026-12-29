@@ -7,10 +7,9 @@
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
-    "Lingwei, Zeng": {
+    "Zeng, Lingwei": {
       "orcid": "0000-0002-8331-6179"
-    },
-    "Zeng, Lingwei": {}
+    }
   },
   "keywords": [
     {
