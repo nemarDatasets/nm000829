@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS Dataset for Stroop Decoding",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 55 participants performing a block-design Stroop task over three runs each. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 source-detector pairs (70 channels including HbO and HbR) sampled at about 25.6 Hz, with neutral, congruent and incongruent block events. It is a BIDS-NIRS derivative conversion of the public Figshare release, intended for cognitive decoding research.",
-  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 source-detector pairs (70 channels: HbO and HbR) at 30 mm separation. Each participant completed three continuous Stroop runs. Released HbO and HbR concentration changes were converted unchanged from Shimadzu text exports into SNIRF files with 2D probe-plane optode coordinates.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded during a multi-day block-design Stroop task, intended for cognitive decoding. It contains oxygenated and deoxygenated haemoglobin concentration changes from 55 participants, with 3 runs each (165 recordings) at 25.64 Hz across 35 source-detector channels. This is a BIDS-NIRS derivative conversion of the public Figshare release, with block-level events for neutral, congruent and incongruent stimuli.",
+  "methods_description": "Recordings were acquired with a Shimadzu LABNIRS system using 12 sources and 12 detectors forming 35 channels at 30 mm separation, sampled at 25.64 Hz. Each participant completed three runs of a block-design Stroop task with neutral, congruent and incongruent conditions. Shimadzu text exports of HbO and HbR concentration changes were converted unchanged to SNIRF/BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,19 +28,9 @@
       "term": "block design"
     },
     {
-      "term": "BIDS-NIRS"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Stroop Test",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Hemoglobins",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
